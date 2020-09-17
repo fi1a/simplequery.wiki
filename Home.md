@@ -62,4 +62,36 @@
 | [:last Selector](lastSelector) | Выбирает последний совпавший элемент.
 | [:lt() Selector](ltSelector) | Выбрать все элементы индексом меньшим заданного.
 | [Multiple Attribute Selector [name=”value”][name2=”value2″]](multipleAttributeSelector) | Выбирает элементы с указанными атрибутами.
-
+| [Multiple Selector (“selector1, selector2, selectorN”)](multipleSelector) | Выбирает результаты всех указанных селекторов.
+| [next()](next) | Получить следующий элемент. Если предоставлен селектор, он извлекает следующий элемент только в том случае, если он соответствует этому селектору.
+| [Next Adjacent Selector (“prev + next”)](nextAdjacentSelector) | Выбирает все следующие элементы, соответствующие «next», которым непосредственно предшествует элемент «prev».
+| [Next Siblings Selector (“prev ~ siblings”)](nextSiblingsSelector) | Выбирает все одноуровневые элементы, которые следуют после элемента «prev», имеют одного и того же родителя и соответствуют фильтрующему селектору.
+| [nextAll()](nextAll) | Выбрать все следующие элементы.
+| [nextUntil()](nextUntil) | Все следующие элементы до элемента удовлетворяющего селектору.
+| [not()](not) | Убрать элементы соответствующие селектору.
+| [:not() Selector](notSelector) | Выбрать все элементы, которые не соответствуют заданному селектору.
+| [:nth-child() Selector](nthChildSelector) | Выбрать все элементы, являющиеся n-ым потомком своего родителя.
+| [:odd Selector](oddSelector) | Выбирает нечетные элементы.
+| [parent()](parent) | Возвращает родителей набора элементов.
+| [:parent Selector](parentSelector) | Выбирает родителя элемента.
+| [parents()](parents) | Выбирает всех родителей набора элементов.
+| [:password Selector](passwordSelector) | Выбрать все элементы типа password.
+| [prepend()](prepend) | Добавление элемента в начало.
+| [prependTo()](prependTo) | Добавление элемента в начало к указанной цели.
+| [prev()](prev) | Получить предыдущий элемент. Если предоставлен селектор, он извлекает предыдущий элемент только в том случае, если он соответствует этому селектору.
+| [prevAll()](prevAll) | Выбрать все предыдущие элементы.
+| [:radio Selector](radioSelector) | Выбрать все элементы типа radio.
+| [remove()](remove) | Удалить набор элементов из DOM.
+| [removeAttr()](removeAttr) | Удалить атрибут у набора элементов.
+| [removeClass()](removeClass) | Удалить класс у набора элементов.
+| [removeData()](removeData) | Удалить данные у набора элементов.
+| [replaceAll()](replaceAll) | Заменить каждый элемент в наборе.
+| [replaceWith()](replaceWith) | Заменить каждый элемент с помощью нового содержимого.
+| [:reset Selector](resetSelector) | Выбрать все элементы типа reset.
+| [:selected Selector](selectedSelector) | Вернуть все выбранные элементы (selected="selected").
+| [.siblings()](siblings) | Получите все элементы на текущим уровне. Если передан селектор - фильтрует результат по нему.
+| [slice()](slice) | Возвращает набор элементов заданного диапазоном индексов.
+| [:submit Selector](submitSelector) | Выбрать все элементы типа submit.
+| [text()](text) | Возвращает текстовое содержимое первого элемента или установит текстовое содержимое для каждого элемента.
+| [:text Selector](textSelector) | Выбрать все элементы типа text.
+| [toggleClass()](toggleClass) | Добавить или удалить класс из каждого элемента, в зависимости от наличия класса.
