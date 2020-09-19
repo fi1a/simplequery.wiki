@@ -42,3 +42,7 @@ $sq('a[hreflang|="en"]')->css('border', '3px dotted green');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[Attribute Contains Prefix Selector [name|=”value”]](https://api.jquery.com/attribute-contains-prefix-selector/)
