@@ -7,51 +7,51 @@
 | Селектор | Описание
 ------ | ------
 | [All Selector (“*”)](All-Selector) | Выбрать все элементы.
-| [Attribute Contains Prefix Selector [name\|=”value”]](attributeContainsPrefixSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, равным заданной строке или начинающимся с этой строки.
-| [Attribute Contains Selector [name*=”value”]](attributeContainsSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим данную подстроку.
-| [Attribute Contains Word Selector [name~=”value”]](attributeContainsWordSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим заданное слово, разделенное пробелами.
-| [Attribute Ends With Selector [name$=”value”]](attributeEndsWithSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, оканчивающимся точно на заданную строку. При сравнении учитывается регистр.
-| [Attribute Equals Selector [name=”value”]](attributeEqualsSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, точно равным определенному значению.
-| [Attribute Not Equal Selector [name!=”value”]](attributeNotEqualSelector) | Выберите элементы, которые либо не имеют указанного атрибута, либо имеют указанный атрибут, но не имеют определенного значения.
-| [Attribute Starts With Selector [name^=”value”]](attributeStartsWithSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, начинающимся точно с заданной строки.
-| [:button Selector](buttonSelector) | Выбирает все элементы button и элементы типа button.
-| [:checkbox Selector](checkboxSelector) | Выбирает все элементы типа checkbox.
-| [:checked Selector](checkedSelector) | Все отмеченные или выбранные элементы.
-| [Child Selector (“parent > child”)](сhildSelector) | Выбирает все "прямые" дочерние элементы.
-| [Class Selector (“.class”)](сlassSelector) | Выбирает все элементы с указанным классом.
-| [Descendant Selector (“ancestor descendant”)](descendantSelector) | Выбирает все элементы, которые являются потомками.
-| [:disabled Selector](disabledSelector) | Выбирает все "не активные" элементы.
-| [Element Selector (“element”)](elementSelector) | Выбирает все элементы с заданным именем тега.
-| [:empty Selector](emptySelector) | Выбирает все элементы, у которых нет дочерних элементов (включая текстовые узлы).
-| [:enabled Selector](enabledSelector) | Выбирает все "активные" элементы.
-| [:eq() Selector](eqSelector) | Выбрать элемент с указанным индексом.
-| [:even Selector](evenSelector) | Выбирает четные элементы.
-| [:file Selector](fileSelector) | Выбрать все элементы типа файл.
-| [:contains() Selector](containsSelector) | Выбрать все элементы содержащие текст.
-| [:first-child Selector](firstСhildSelector) | Выбирает все элементы, которые являются первыми дочерними элементами родителя.
-| [:first Selector](firstSelector) | Выбирает первый совпавший элемент.
-| [:gt() Selector](gtSelector) | Выбрать все элементы с превышающим индексом.
-| [Has Attribute Selector [name]](hasAttributeSelector) | Выбирает элементы с указанным атрибутом и любым значением.
-| [:hidden Selector](hiddenSelector) | Выбирает все элементы с типом hidden.
-| [ID Selector (“#id”)](idSelector) | Выбирает один элемент с заданным атрибутом id.
-| [:input Selector](inputSelector) | Выбирает все input, textarea, select и button элементы.
-| [:last-child Selector](lastСhildSelector) | Выбирает все элементы, которые являются последними дочерними элементами родителя.
-| [:last Selector](lastSelector) | Выбирает последний совпавший элемент.
-| [:lt() Selector](ltSelector) | Выбрать все элементы индексом меньшим заданного.
-| [Multiple Attribute Selector [name=”value”][name2=”value2″]](multipleAttributeSelector) | Выбирает элементы с указанными атрибутами.
-| [Multiple Selector (“selector1, selector2, selectorN”)](multipleSelector) | Выбирает результаты всех указанных селекторов.
-| [Next Adjacent Selector (“prev + next”)](nextAdjacentSelector) | Выбирает все следующие элементы, соответствующие «next», которым непосредственно предшествует элемент «prev».
-| [Next Siblings Selector (“prev ~ siblings”)](nextSiblingsSelector) | Выбирает все одноуровневые элементы, которые следуют после элемента «prev», имеют одного и того же родителя и соответствуют фильтрующему селектору.
-| [:not() Selector](notSelector) | Выбрать все элементы, которые не соответствуют заданному селектору.
-| [:nth-child() Selector](nthChildSelector) | Выбрать все элементы, являющиеся n-ым потомком своего родителя.
-| [:odd Selector](oddSelector) | Выбирает нечетные элементы.
-| [:parent Selector](parentSelector) | Выбирает родителя элемента.
-| [:password Selector](passwordSelector) | Выбрать все элементы типа password.
-| [:radio Selector](radioSelector) | Выбрать все элементы типа radio.
-| [:reset Selector](resetSelector) | Выбрать все элементы типа reset.
-| [:selected Selector](selectedSelector) | Вернуть все выбранные элементы (selected="selected").
-| [:submit Selector](submitSelector) | Выбрать все элементы типа submit.
-| [:text Selector](textSelector) | Выбрать все элементы типа text.
+| [Attribute Contains Prefix Selector [name\|=”value”]](Attribute-Contains-Prefix-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, равным заданной строке или начинающимся с этой строки.
+| [Attribute Contains Selector [name*=”value”]](Attribute-Contains-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим данную подстроку.
+| [Attribute Contains Word Selector [name~=”value”]](Attribute-Contains-Word-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим заданное слово, разделенное пробелами.
+| [Attribute Ends With Selector [name$=”value”]](Attribute-Ends-With-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, оканчивающимся точно на заданную строку. При сравнении учитывается регистр.
+| [Attribute Equals Selector [name=”value”]](Attribute-Equals-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, точно равным определенному значению.
+| [Attribute Not Equal Selector [name!=”value”]](Attribute-Not-Equal-Selector) | Выберите элементы, которые либо не имеют указанного атрибута, либо имеют указанный атрибут, но не имеют определенного значения.
+| [Attribute Starts With Selector [name^=”value”]](Attribute-Starts-With-Selecto) | Выбирает элементы, которые имеют указанный атрибут со значением, начинающимся точно с заданной строки.
+| [:button Selector](button-Selector) | Выбирает все элементы button и элементы типа button.
+| [:checkbox Selector](checkbox-Selector) | Выбирает все элементы типа checkbox.
+| [:checked Selector](checked-Selector) | Все отмеченные или выбранные элементы.
+| [Child Selector (“parent > child”)](Child-Selector) | Выбирает все "прямые" дочерние элементы.
+| [Class Selector (“.class”)](Class-Selector) | Выбирает все элементы с указанным классом.
+| [Descendant Selector (“ancestor descendant”)](Descendant-Selector) | Выбирает все элементы, которые являются потомками.
+| [:disabled Selector](disabled-Selector) | Выбирает все "не активные" элементы.
+| [Element Selector (“element”)](Element-Selector) | Выбирает все элементы с заданным именем тега.
+| [:empty Selector](empty-Selector) | Выбирает все элементы, у которых нет дочерних элементов (включая текстовые узлы).
+| [:enabled Selector](enabled-Selector) | Выбирает все "активные" элементы.
+| [:eq() Selector](eq-Selector) | Выбрать элемент с указанным индексом.
+| [:even Selector](even-Selector) | Выбирает четные элементы.
+| [:file Selector](file-Selector) | Выбрать все элементы типа файл.
+| [:contains() Selector](contains-Selector) | Выбрать все элементы содержащие текст.
+| [:first-child Selector](firstChild-Selector) | Выбирает все элементы, которые являются первыми дочерними элементами родителя.
+| [:first Selector](first-Selector) | Выбирает первый совпавший элемент.
+| [:gt() Selector](gt-Selector) | Выбрать все элементы с превышающим индексом.
+| [Has Attribute Selector [name]](Has-Attribute-Selector) | Выбирает элементы с указанным атрибутом и любым значением.
+| [:hidden Selector](hidden-Selector) | Выбирает все элементы с типом hidden.
+| [ID Selector (“#id”)](ID-Selector) | Выбирает один элемент с заданным атрибутом id.
+| [:input Selector](input-Selector) | Выбирает все input, textarea, select и button элементы.
+| [:last-child Selector](lastСhild-Selector) | Выбирает все элементы, которые являются последними дочерними элементами родителя.
+| [:last Selector](last-Selector) | Выбирает последний совпавший элемент.
+| [:lt() Selector](lt-Selector) | Выбрать все элементы индексом меньшим заданного.
+| [Multiple Attribute Selector [name=”value”][name2=”value2″]](Multiple-Attribute-Selector) | Выбирает элементы с указанными атрибутами.
+| [Multiple Selector (“selector1, selector2, selectorN”)](Multiple-Selector) | Выбирает результаты всех указанных селекторов.
+| [Next Adjacent Selector (“prev + next”)](Next-Adjacent-Selector) | Выбирает все следующие элементы, соответствующие «next», которым непосредственно предшествует элемент «prev».
+| [Next Siblings Selector (“prev ~ siblings”)](Next-Siblings-Selector) | Выбирает все одноуровневые элементы, которые следуют после элемента «prev», имеют одного и того же родителя и соответствуют фильтрующему селектору.
+| [:not() Selector](not-Selector) | Выбрать все элементы, которые не соответствуют заданному селектору.
+| [:nth-child() Selector](nthChild-Selector) | Выбрать все элементы, являющиеся n-ым потомком своего родителя.
+| [:odd Selector](odd-Selector) | Выбирает нечетные элементы.
+| [:parent Selector](parent-Selector) | Выбирает родителя элемента.
+| [:password Selector](password-Selector) | Выбрать все элементы типа password.
+| [:radio Selector](radio-Selector) | Выбрать все элементы типа radio.
+| [:reset Selector](reset-Selector) | Выбрать все элементы типа reset.
+| [:selected Selector](selected-Selector) | Вернуть все выбранные элементы (selected="selected").
+| [:submit Selector](submit-Selector) | Выбрать все элементы типа submit.
+| [:text Selector](text-Selector) | Выбрать все элементы типа text.
 
 ### Методы
 
