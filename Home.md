@@ -113,8 +113,8 @@
 | Метод | Описание
 ------ | ------
 | [getEncoding()](getEncoding) | Возвращает кодировку документа.
-| [setDomDocument()](setDomDocument) | Устанавливает контекст.
-| [getDomDocument()](getDomDocument) | Возвращает контекст.
+| [setDomDocument()](setDomDocument) | Устанавливает контекст (\DOMDocument).
+| [getDomDocument()](getDomDocument) | Возвращает контекст (\DOMDocument).
 | [setVariable()](setVariable) | Устанавливает переменную.
 | [getVariable()](getVariable) | Возврашает переменную.
 | [hasVariable()](hasVariable) | Возвращает true, если переменная есть.
