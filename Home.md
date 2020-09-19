@@ -6,7 +6,7 @@
 
 | Селектор | Описание
 ------ | ------
-| [All Selector (“*”)](allSelector) | Выбрать все элементы.
+| [All Selector (“*”)](All-Selector) | Выбрать все элементы.
 | [Attribute Contains Prefix Selector [name\|=”value”]](attributeContainsPrefixSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, равным заданной строке или начинающимся с этой строки.
 | [Attribute Contains Selector [name*=”value”]](attributeContainsSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим данную подстроку.
 | [Attribute Contains Word Selector [name~=”value”]](attributeContainsWordSelector) | Выбирает элементы, которые имеют указанный атрибут со значением, содержащим заданное слово, разделенное пробелами.
