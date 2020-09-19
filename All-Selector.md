@@ -92,3 +92,6 @@ $sq('body')->prepend('<h3>' . $elementCount . ' elements found</h3>');
 </html>
 ```
 
+## jQuery API
+
+[All Selector (“*”)](https://api.jquery.com/all-selector/)
