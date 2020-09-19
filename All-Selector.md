@@ -25,7 +25,7 @@
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-$elements = $sq('*')->css( 'border', '3px solid red' );
+$elements = $sq('*')->css('border', '3px solid red');
 $elementCount = count($elements);
 $sq('body')->prepend('<h3>' . $elementCount . ' elements found</h3>');
 ```
@@ -70,7 +70,7 @@ $sq('body')->prepend('<h3>' . $elementCount . ' elements found</h3>');
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-$elements = $sq('body')->find('*')->css( 'border', '3px solid red' );
+$elements = $sq('body')->find('*')->css('border', '3px solid red');
 $elementCount = count($elements);
 $sq('body')->prepend('<h3>' . $elementCount . ' elements found</h3>');
 ```
