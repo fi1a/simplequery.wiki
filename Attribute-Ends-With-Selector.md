@@ -29,6 +29,18 @@ $sq('input[name$="letter"]')->val('a letter');
 Результат:
 
 ```html
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>attributeEndsWith demo</title>
+    </head>
+    <body>
+        <input name="newsletter" value="a letter">
+        <input name="milkman">
+        <input name="jobletter" value="a letter">
+    </body>
+</html>
 ```
 
 ## jQuery API
