@@ -24,7 +24,7 @@
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-$input = $sq('div:contains("John")')->css('text-decoration', 'underline');
+$sq('div:contains("John")')->css('text-decoration', 'underline');
 ```
 
 Результат:
