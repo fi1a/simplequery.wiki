@@ -50,7 +50,7 @@ $sq('form fieldset input')->css('backgroundColor', 'yellow');
             <input name="name" id="name" style="border: 2px dotted blue;">
             <fieldset>
                 <label for="newsletter">Grandchild of form, child of fieldset:</label>
-                <input name="newsletter" id="newsletter" style="border: 2px dotted blue; backgroundColor: yellow;">
+                <input name="newsletter" id="newsletter" style="border: 2px dotted blue; background-color: yellow;">
             </fieldset>
         </form>
         Sibling to form: <input name="none">
