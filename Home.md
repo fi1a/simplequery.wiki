@@ -19,6 +19,7 @@
 | [:checked Selector](checked-Selector) | Все отмеченные или выбранные элементы.
 | [Child Selector (“parent > child”)](Child-Selector) | Выбирает все "прямые" дочерние элементы.
 | [Class Selector (“.class”)](Class-Selector) | Выбирает все элементы с указанным классом.
+| [:contains() Selector](contains-Selector) | Выбрать все элементы содержащие текст.
 | [Descendant Selector (“ancestor descendant”)](Descendant-Selector) | Выбирает все элементы, которые являются потомками.
 | [:disabled Selector](disabled-Selector) | Выбирает все "не активные" элементы.
 | [Element Selector (“element”)](Element-Selector) | Выбирает все элементы с заданным именем тега.
@@ -27,7 +28,6 @@
 | [:eq() Selector](eq-Selector) | Выбрать элемент с указанным индексом.
 | [:even Selector](even-Selector) | Выбирает четные элементы.
 | [:file Selector](file-Selector) | Выбрать все элементы типа файл.
-| [:contains() Selector](contains-Selector) | Выбрать все элементы содержащие текст.
 | [:first-child Selector](firstChild-Selector) | Выбирает все элементы, которые являются первыми дочерними элементами родителя.
 | [:first Selector](first-Selector) | Выбирает первый совпавший элемент.
 | [:gt() Selector](gt-Selector) | Выбрать все элементы с превышающим индексом.
