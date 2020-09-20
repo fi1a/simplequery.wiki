@@ -13,7 +13,7 @@
 | [Attribute Ends With Selector [name$=”value”]](Attribute-Ends-With-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, оканчивающимся точно на заданную строку. При сравнении учитывается регистр.
 | [Attribute Equals Selector [name=”value”]](Attribute-Equals-Selector) | Выбирает элементы, которые имеют указанный атрибут, точно равный определенному значению.
 | [Attribute Not Equal Selector [name!=”value”]](Attribute-Not-Equal-Selector) | Выбирает элементы, которые либо не имеют указанного атрибута, либо имеют указанный атрибут, но не имеют определенного значения.
-| [Attribute Starts With Selector [name^=”value”]](Attribute-Starts-With-Selecto) | Выбирает элементы, которые имеют указанный атрибут со значением, начинающимся точно с заданной строки.
+| [Attribute Starts With Selector [name^=”value”]](Attribute-Starts-With-Selector) | Выбирает элементы, которые имеют указанный атрибут со значением, начинающимся точно с заданной строки.
 | [:button Selector](button-Selector) | Выбирает все элементы button и элементы типа button.
 | [:checkbox Selector](checkbox-Selector) | Выбирает все элементы типа checkbox.
 | [:checked Selector](checked-Selector) | Все отмеченные или выбранные элементы.
