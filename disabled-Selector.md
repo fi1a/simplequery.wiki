@@ -44,3 +44,7 @@ $sq('input:disabled')->val('this is it');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[:disabled Selector](https://api.jquery.com/disabled-selector/)
