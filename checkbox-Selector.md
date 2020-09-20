@@ -29,7 +29,7 @@
             <input type="text">
             
             <select>
-            <option>Option</option>
+                <option>Option</option>
             </select>
             
             <textarea></textarea>
@@ -79,7 +79,7 @@ $sq('div')->text('For this type found ' . count($input) . '.');
             <input type="text">
             
             <select>
-            <option>Option</option>
+                <option>Option</option>
             </select>
             
             <textarea></textarea>
