@@ -44,3 +44,7 @@ $sq('div[id]')->css('border', '2px dotted blue');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[Has Attribute Selector [name]](https://api.jquery.com/has-attribute-selector/)
