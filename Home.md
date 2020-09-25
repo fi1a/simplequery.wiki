@@ -43,7 +43,7 @@
 | [Next Adjacent Selector (“prev + next”)](Next-Adjacent-Selector) | Выбирает все следующие элементы, соответствующие «next», которым непосредственно предшествует элемент «prev».
 | [Next Siblings Selector (“prev ~ siblings”)](Next-Siblings-Selector) | Выбирает все одноуровневые элементы, которые следуют после элемента «prev», имеют одного и того же родителя и соответствуют фильтрующему селектору.
 | [:odd Selector](odd-Selector) | Выбирает нечетные элементы.
-| [:parent Selector](parent-Selector) | Выбирает родителя элемента.
+| [:parent Selector](parent-Selector) | Выбирает элемент имеющий дочерние элементы.
 | [:password Selector](password-Selector) | Выбрать все элементы типа password.
 | [:radio Selector](radio-Selector) | Выбрать все элементы типа radio.
 | [:reset Selector](reset-Selector) | Выбрать все элементы типа reset.
