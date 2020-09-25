@@ -42,8 +42,6 @@
 | [Multiple Selector (“selector1, selector2, selectorN”)](Multiple-Selector) | Выбирает результаты всех указанных селекторов.
 | [Next Adjacent Selector (“prev + next”)](Next-Adjacent-Selector) | Выбирает все следующие элементы, соответствующие «next», которым непосредственно предшествует элемент «prev».
 | [Next Siblings Selector (“prev ~ siblings”)](Next-Siblings-Selector) | Выбирает все одноуровневые элементы, которые следуют после элемента «prev», имеют одного и того же родителя и соответствуют фильтрующему селектору.
-| [:not() Selector](not-Selector) | Выбрать все элементы, которые не соответствуют заданному селектору.
-| [:nth-child() Selector](nthChild-Selector) | Выбрать все элементы, являющиеся n-ым потомком своего родителя.
 | [:odd Selector](odd-Selector) | Выбирает нечетные элементы.
 | [:parent Selector](parent-Selector) | Выбирает родителя элемента.
 | [:password Selector](password-Selector) | Выбрать все элементы типа password.
