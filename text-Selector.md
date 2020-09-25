@@ -74,3 +74,7 @@ $sq('div')->text('For this type found ' . count($inputs) . '.');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[:text Selector](https://api.jquery.com/text-selector/)
