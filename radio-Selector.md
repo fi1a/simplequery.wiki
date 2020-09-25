@@ -9,7 +9,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>password demo</title>
+        <title>radio demo</title>
     </head>
     <body>
         <form>
@@ -49,7 +49,7 @@ $sq('div')->text('For this type found ' . count($inputs) . '.');
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>password demo</title>
+        <title> radio demo</title>
     </head>
     <body>
         <form>
