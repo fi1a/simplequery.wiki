@@ -2,6 +2,8 @@
 
 ## Пример
 
+Добавить последнему выбранному p класс "selected".
+
 ```html
 <!doctype html>
 <html lang="en">
