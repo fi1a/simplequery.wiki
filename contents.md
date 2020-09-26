@@ -39,3 +39,7 @@ $sq('p')->contents()->wrap('<b></b>');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[.contents()](https://api.jquery.com/contents/)
