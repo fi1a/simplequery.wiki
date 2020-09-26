@@ -47,3 +47,7 @@ $sq('#foo')->children()->css('background', 'yellow');
     </body>
 </html>
 ```
+
+## jQuery API
+
+[.children()](https://api.jquery.com/children/)
