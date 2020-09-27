@@ -9,7 +9,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>insertAfter demo</title>
+        <title>insertBefore demo</title>
     </head>
     <body>
         <div id="foo">FOO!</div>
@@ -33,7 +33,7 @@ $sq('p')->insertBefore('#foo');
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>insertAfter demo</title>
+        <title>insertBefore demo</title>
     </head>
     <body>
         <p> is what I said... </p><div id="foo">FOO!</div>
