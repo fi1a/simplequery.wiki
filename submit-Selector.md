@@ -50,7 +50,7 @@ $sq('div')->text('For this type found ' . count($inputs) . '.');
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title> submit demo</title>
+        <title>submit demo</title>
     </head>
     <body>
         <form>
