@@ -66,7 +66,6 @@ $sq('#myDiv')->css('border', '3px solid red');
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-
 $sq('#myID\.entry\[1\]')->css('border', '3px solid red');
 ```
 
