@@ -21,7 +21,7 @@
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-$sq('p')->map(function ($index, $div) use ($sq) {
+$sq('p')->map(function ($div, $index) use ($sq) {
     $parent = $sq($div)->parent();
     if ($parent->hasClass('target')) {
         return $parent->get(0);
