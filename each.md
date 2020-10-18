@@ -21,7 +21,7 @@
 use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
-$sq('div')->each(function ($index, $div) use ($sq) {
+$sq('div')->each(function ($div, $index) use ($sq) {
     $sq($div)->text($index);
 });
 ```
