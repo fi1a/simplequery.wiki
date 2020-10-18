@@ -1,4 +1,4 @@
-Заменить каждый элемент с помощью нового содержимого.
+Заменить каждый элемент на новое содержимое.
 
 ## Пример
 
@@ -24,7 +24,7 @@ use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
 
-$sq('button')->each(function ($index, $button) use ($sq) {
+$sq('button')->each(function ($button) use ($sq) {
     $sq($button)->replaceWith('<div>' . $sq($button)->text() . '</div>');
 });
 ```
