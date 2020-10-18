@@ -28,7 +28,7 @@ use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
 
-$parentEls = implode(', ', $sq('b')->parents()->map(function ($index, $element) use ($sq) {
+$parentEls = implode(', ', $sq('b')->parents()->map(function ($element) use ($sq) {
     /**
      * @var \DOMNode $element
      */
