@@ -13,7 +13,7 @@ $variables = new Collection([
     'news' => 'body > .content > .news',
     'title' => 'h1',
 ]);
-$sq->addVariables($variables);
+$sq-> setVariables($variables);
 
 $sq->hasVariable('news'); // true
 ```
