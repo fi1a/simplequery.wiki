@@ -118,7 +118,7 @@
 | [setVariable()](setVariable) | Устанавливает переменную.
 | [getVariable()](getVariable) | Возврашает переменную.
 | [hasVariable()](hasVariable) | Возвращает true, если переменная есть.
-| [addVariables()](addVariables) | Добавляет переменные.
+| [setVariables()](setVariables) | Устанавливает переменные.
 | [deleteVariable()](deleteVariable) | Удаляет переменную.
 | [getVariables()](getVariables) | Возвращает все переменные.
 
