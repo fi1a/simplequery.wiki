@@ -39,7 +39,7 @@ use Fi1a\SimpleQuery\SimpleQuery;
 
 $sq = new SimpleQuery($html);
 
-$sq('html > body > *, body')->each(function ($index, $element) use ($sq) {
+$sq('html > body > *, body')->each(function ($element) use ($sq) {
     /**
      * @var \DOMNode $element
      */
