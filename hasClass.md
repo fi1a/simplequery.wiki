@@ -24,7 +24,7 @@ use Fi1a\SimpleQuery\SimpleQuery;
 $sq = new SimpleQuery($html);
 
 $sq('p')
-    ->map(function ($index, $element) use ($sq) {
+    ->map(function ($element) use ($sq) {
         return $sq($element)->hasClass('selected');
     })->getArrayCopy(); // [false, true,]
 ```
