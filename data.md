@@ -61,7 +61,7 @@ $sq('span')->last()->text($sq('div')->data('test')['last']);
 ```php
 $sq = new SimpleQuery();
 
-$element = $sq('<span/>');
+$element = $sq('&lt;span/&gt;');
 $element->data('foo'); // null
 $element->data(); // []
 
