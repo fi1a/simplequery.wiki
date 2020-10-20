@@ -7,7 +7,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>map demo</title>
+        <title>diff demo</title>
     </head>
     <body>
         <div class="not-that"></div>
@@ -35,7 +35,7 @@ $allDivs->diff($divs)->css('border', '3px solid red');
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>map demo</title>
+        <title>diff demo</title>
     </head>
     <body>
         <div class="not-that"></div>
