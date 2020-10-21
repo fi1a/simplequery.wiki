@@ -121,6 +121,7 @@
 | [setVariables()](setVariables) | Устанавливает переменные.
 | [deleteVariable()](deleteVariable) | Удаляет переменную.
 | [getVariables()](getVariables) | Возвращает все переменные.
+| [getDocumentHtml()](getDocumentHtml) | Возвращает html документа или общий html наборов.
 
 ### Методы коллекции
 
