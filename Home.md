@@ -21,7 +21,7 @@
 | [:checked Selector](checked-Selector) | Все отмеченные или выбранные элементы.
 | [Child Selector (“parent > child”)](Child-Selector) | Выбирает все "прямые" дочерние элементы.
 | [Class Selector (“.class”)](Class-Selector) | Выбирает все элементы с указанным классом.
-| [:contains() Selector](contains-Selector) | Выбрать все элементы содержащие текст.
+| [:contains() Selector](contains-Selector) | Выбрать все элементы, содержащие текст.
 | [Descendant Selector (“ancestor descendant”)](Descendant-Selector) | Выбирает все элементы, которые являются потомками.
 | [:disabled Selector](disabled-Selector) | Выбирает все "не активные" элементы.
 | [Element Selector (“element”)](Element-Selector) | Выбирает все элементы с заданным именем тега.
