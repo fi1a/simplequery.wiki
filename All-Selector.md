@@ -4,7 +4,7 @@
 
 ### Пример 1
 
-Найти все элементы включая (html, head, body).
+Найти все элементы, включая (html, head, body).
 
 ```html
 <!doctype html>
