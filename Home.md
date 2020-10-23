@@ -33,7 +33,7 @@
 | [:first-child Selector](firstChild-Selector) | Выбирает все элементы, которые являются первыми дочерними элементами родителя.
 | [:first Selector](first-Selector) | Выбирает первый совпавший элемент.
 | [:gt() Selector](gt-Selector) | Выбрать все элементы с превышающим индексом.
-| [Has Attribute Selector [name]](Has-Attribute-Selector) | Выбирает элементы с указанным атрибутом и любым значением.
+| [Has Attribute Selector [name]](Has-Attribute-Selector) | Выбрать элементы с указанным атрибутом и любым значением.
 | [:hidden Selector](hidden-Selector) | Выбирает все элементы с типом hidden. Не выбирает элементы со style="display: none;" и т.д.
 | [ID Selector (“#id”)](ID-Selector) | Выбирает один элемент с заданным атрибутом id.
 | [:input Selector](input-Selector) | Выбирает все input, textarea, select и button элементы.
