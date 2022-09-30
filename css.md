@@ -66,3 +66,7 @@ $sq = new SimpleQuery($html);
 
 $sq('p')->css(); // ['display' => 'block', 'backgroundColor' => 'red']
 ```
+
+## jQuery API
+
+[.css()](https://api.jquery.com/css/)
