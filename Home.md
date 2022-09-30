@@ -37,6 +37,7 @@
 | [:hidden Selector](hidden-Selector) | Выбирает все элементы с типом hidden. Не выбирает элементы со style="display: none;" и т.д.
 | [ID Selector (“#id”)](ID-Selector) | Выбирает один элемент с заданным атрибутом id.
 | [:input Selector](input-Selector) | Выбирает все input, textarea, select и button элементы.
+| [:lang Selector](lang-Selector) | Выбирает все элементы указанного языка.
 | [:last-child Selector](lastChild-Selector) | Выбирает все элементы, которые являются последними дочерними элементами родителя.
 | [:last Selector](last-Selector) | Выбирает последний совпавший элемент.
 | [:lt() Selector](lt-Selector) | Выбрать все элементы индексом меньшим заданного.
