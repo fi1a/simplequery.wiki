@@ -9,7 +9,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>show demo</title>
+        <title>hide demo</title>
     </head>
     <body>
         <p>Hello  2</p>
@@ -32,7 +32,7 @@ $sq('p')->hide();
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>show demo</title>
+        <title>hide demo</title>
     </head>
     <body>
         <p style="display: none;">Hello  2</p>
