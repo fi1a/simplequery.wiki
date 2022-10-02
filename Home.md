@@ -101,6 +101,7 @@
 | [removeData()](removeData) | Удалить данные у набора элементов.
 | [replaceAll()](replaceAll) | Заменить каждый элемент в наборе.
 | [replaceWith()](replaceWith) | Заменить каждый элемент на новое содержимое.
+| [serialize()](serialize) | Получить набор элементов формы в виде строки.
 | [serializeArray()](serializeArray) | Получить набор элементов формы как массив с именами и значениями.
 | [serializeNested()](serializeNested) | Получить набор элементов формы в виде вложенного массива.
 | [show()](show) | Отобразить элементы.
