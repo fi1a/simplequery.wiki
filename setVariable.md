@@ -30,5 +30,5 @@ use Fi1a\SimpleQuery\SimpleQuery;
 $sq = new SimpleQuery($html);
 $sq->setVariable('news', 'body > .content > .news');
 $sq->setVariable('title', 'h1');
-$sq('{{news}} > {{title}}')->text(); // "News title"
+$sq('{{news|unescape}} > {{title}}')->text(); // "News title"
 ```
